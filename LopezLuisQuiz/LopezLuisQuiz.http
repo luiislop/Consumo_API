@@ -1,0 +1,6 @@
+@LopezLuisQuiz_HostAddress = http://localhost:5207
+
+GET {{LopezLuisQuiz_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
